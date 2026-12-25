@@ -1,4 +1,4 @@
-## Olá, eu sou o João Hélio! 👋
+## Olá! 👋
 
 Sou estudante de **Engenharia de Dados**, focado em desenvolvimento de pipelines ETL, manipulação de dados e integração com bancos de dados relacionais.
 
